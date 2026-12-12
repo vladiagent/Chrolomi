@@ -1,0 +1,98 @@
+{
+  "kitty": {
+    "name": "Kitty",
+    "status": "Config parser tested",
+    "setup": "Copy the theme, then add the include line below to kitty.conf after other color settings. Reload Kitty.",
+    "command": "mkdir -p ~/.config/kitty\ncp ports/kitty/{id}.conf ~/.config/kitty/chrolomi.conf",
+    "config": "include chrolomi.conf"
+  },
+  "alacritty": {
+    "name": "Alacritty",
+    "status": "TOML parsed · migration dry run tested",
+    "setup": "Copy the theme and add the import to [Alacritty’s TOML configuration](https://alacritty.org/config-alacritty.html). Merge it into the existing general.import array if present. Local color settings override imports.",
+    "command": "mkdir -p ~/.config/alacritty\ncp ports/alacritty/{id}.toml ~/.config/alacritty/chrolomi.toml",
+    "config": "[general]\nimport = [\"~/.config/alacritty/chrolomi.toml\"]"
+  },
+  "ghostty": {
+    "name": "Ghostty",
+    "status": "Named theme and ANSI colors verified",
+    "setup": "Copy the file to the [user theme directory](https://ghostty.org/docs/features/theme), then set the theme in your Ghostty config and reload. If XDG_CONFIG_HOME is set, use it in place of ~/.config.",
+    "command": "mkdir -p ~/.config/ghostty/themes\ncp ports/ghostty/{id}.conf ~/.config/ghostty/themes/chrolomi-{id}",
+    "config": "theme = chrolomi-{id}"
+  },
+  "windows-terminal": {
+    "name": "Windows Terminal",
+    "status": "JSON checked · Windows untested",
+    "setup": "From PowerShell, copy the scheme object with this command. Paste it into the schemes array in settings.json, preserving existing objects. Add the property below to your chosen profile.",
+    "command": "Get-Content -Raw ports/windows-terminal/{id}.json | Set-Clipboard",
+    "config": "\"colorScheme\": \"Chrolomi {name}\""
+  },
+  "vscode": {
+    "name": "VS Code",
+    "status": "Code - OSS detected extension · UI untested",
+    "setup": "Install this local color theme extension for desktop VS Code on Linux or macOS. Restart VS Code and select Chrolomi {name} under Preferences → Color Theme. The extension includes all four flavors.",
+    "command": "mkdir -p ~/.vscode/extensions/vladiagent.chrolomi-0.1.0\ncp -R ports/vscode/package.json ports/vscode/themes ~/.vscode/extensions/vladiagent.chrolomi-0.1.0/"
+  },
+  "neovim": {
+    "name": "Neovim",
+    "status": "Headless load tested",
+    "setup": "Copy the colorscheme and add the two lines below to init.lua. Use a truecolor terminal.",
+    "command": "mkdir -p ~/.config/nvim/colors\ncp ports/neovim/colors/chrolomi-{id}.lua ~/.config/nvim/colors/",
+    "config": "vim.opt.termguicolors = true\nvim.cmd.colorscheme('chrolomi-{id}')"
+  },
+  "hyprland": {
+    "name": "Hyprland",
+    "status": "Lua config verified · legacy format untested",
+    "setup": "Use the Lua config format. Load the module from hyprland.lua after the general settings to apply the window borders and shadow. For older Hyprlang configurations, see the legacy file in this port.",
+    "command": "mkdir -p ~/.config/hypr\ncp ports/hyprland/{id}.lua ~/.config/hypr/chrolomi.lua",
+    "config": "require(\"chrolomi\")"
+  },
+  "waybar": {
+    "name": "Waybar",
+    "status": "GTK CSS parsed · Waybar untested",
+    "setup": "Import the stylesheet at the top of style.css and restart Waybar. Later rules can override the bar, workspace, battery and tooltip colors.",
+    "command": "mkdir -p ~/.config/waybar\ncp ports/waybar/{id}.css ~/.config/waybar/chrolomi.css",
+    "config": "@import url(\"chrolomi.css\");"
+  },
+  "quickshell": {
+    "name": "Quickshell",
+    "status": "QML lint and offscreen load tested",
+    "setup": "Place Chrolomi.qml beside shell.qml. Instantiate the palette inside your root component. Bind existing components to its properties, such as scheme.accent.",
+    "command": "mkdir -p ~/.config/quickshell\ncp ports/quickshell/{name}.qml ~/.config/quickshell/Chrolomi.qml",
+    "config": "Chrolomi { id: scheme }\n// Inside a panel\n// color: scheme.background"
+  },
+  "kde": {
+    "name": "KDE Plasma",
+    "status": "KConfig parsed · UI untested",
+    "setup": "Copy the color scheme, then select Chrolomi {name} under System Settings → Colors & Themes → Colors and apply it.",
+    "command": "mkdir -p ~/.local/share/color-schemes\ncp ports/kde/Chrolomi{name}.colors ~/.local/share/color-schemes/"
+  },
+  "gtk": {
+    "name": "GTK 3",
+    "status": "GTK CSS parsed · UI untested",
+    "setup": "Add the import at the top of gtk.css and reopen GTK 3 applications. This is a color override for common widgets. GTK 4 and libadwaita are outside its scope.",
+    "command": "mkdir -p ~/.config/gtk-3.0\ncp ports/gtk/{id}.css ~/.config/gtk-3.0/chrolomi.css",
+    "config": "@import url(\"chrolomi.css\");"
+  },
+  "fish": {
+    "name": "Fish",
+    "status": "Shell load tested",
+    "setup": "Copy the theme, then run the line below in Fish to try it. Add that line to config.fish to load it at startup. The terminal controls the background.",
+    "command": "mkdir -p ~/.config/fish/themes\ncp ports/fish/chrolomi-{id}.theme ~/.config/fish/themes/",
+    "config": "fish_config theme choose chrolomi-{id}"
+  },
+  "bash": {
+    "name": "Bash",
+    "status": "Prompt expansion tested",
+    "setup": "Copy the prompt, then source it at the end of ~/.bashrc. Start an interactive Bash session. The prompt shows user, host, working directory and shell privilege. It sets only PS1. Use a matching truecolor terminal theme for the background.",
+    "command": "mkdir -p ~/.config/chrolomi\ncp ports/bash/{id}.bash ~/.config/chrolomi/",
+    "config": "source \"$HOME/.config/chrolomi/{id}.bash\""
+  },
+  "zsh": {
+    "name": "Zsh",
+    "status": "Prompt expansion tested",
+    "setup": "Copy the prompt, then source it at the end of ~/.zshrc after any theme plugins. Start an interactive Zsh session with [prompt expansion](https://zsh.sourceforge.io/Doc/Release/Prompt-Expansion.html) enabled (PROMPT_PERCENT). It sets only PROMPT. Use a matching truecolor terminal theme for the background.",
+    "command": "mkdir -p ~/.config/chrolomi\ncp ports/zsh/{id}.zsh ~/.config/chrolomi/",
+    "config": "source \"$HOME/.config/chrolomi/{id}.zsh\""
+  }
+}

@@ -1,0 +1,35 @@
+@define-color chrolomi_background #0D1716;
+@define-color chrolomi_surface #142421;
+@define-color chrolomi_elevated #1C302B;
+@define-color chrolomi_overlay #283F38;
+@define-color chrolomi_border #39544A;
+@define-color chrolomi_text #E1F0E9;
+@define-color chrolomi_secondary #B1CAC1;
+@define-color chrolomi_muted #92B0A4;
+@define-color chrolomi_accent #82B59E;
+@define-color chrolomi_accentHover #9DCCB7;
+@define-color chrolomi_onAccent #081A14;
+@define-color chrolomi_selection #2A5148;
+@define-color chrolomi_cursor #9DDEC1;
+@define-color chrolomi_red #E79389;
+@define-color chrolomi_orange #DDA379;
+@define-color chrolomi_yellow #E1C782;
+@define-color chrolomi_green #8FC595;
+@define-color chrolomi_cyan #7AC7C7;
+@define-color chrolomi_blue #8FB6D8;
+@define-color chrolomi_purple #B4A6D7;
+@define-color chrolomi_pink #D698B3;
+
+window#waybar, tooltip { background-color: @chrolomi_surface; color: @chrolomi_text; }
+tooltip { border: 1px solid @chrolomi_border; }
+tooltip label { color: @chrolomi_text; }
+#workspaces button { color: @chrolomi_secondary; background: transparent; }
+#workspaces button:hover { color: @chrolomi_text; background: @chrolomi_overlay; }
+#workspaces button.focused, #workspaces button.active {
+  background: @chrolomi_accent;
+  color: @chrolomi_onAccent;
+}
+#workspaces button.urgent, #battery.critical { color: @chrolomi_background; background: @chrolomi_red; }
+#battery.charging, #network { color: @chrolomi_green; }
+#clock { color: @chrolomi_cyan; }
+#battery.warning:not(.charging) { color: @chrolomi_yellow; }

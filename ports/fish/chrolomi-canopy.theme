@@ -1,0 +1,27 @@
+fish_color_normal E1F0E9
+fish_color_command 8FC595
+fish_color_keyword B4A6D7
+fish_color_quote E1C782
+fish_color_redirection 7AC7C7
+fish_color_end DDA379
+fish_color_error E79389
+fish_color_param 8FB6D8
+fish_color_comment 92B0A4
+fish_color_operator D698B3
+fish_color_escape DDA379
+fish_color_option 7AC7C7
+fish_color_autosuggestion 92B0A4
+fish_color_valid_path 8FC595
+fish_color_user 8FC595
+fish_color_host 7AC7C7
+fish_color_host_remote D698B3
+fish_color_cwd 8FB6D8
+fish_color_cancel E79389
+fish_color_status E79389
+fish_color_search_match E1F0E9 --background=2A5148
+fish_color_selection E1F0E9 --background=2A5148
+fish_pager_color_prefix 8FC595
+fish_pager_color_progress 7AC7C7
+fish_pager_color_description 92B0A4
+fish_pager_color_completion E1F0E9
+fish_pager_color_selected_background --background=2A5148

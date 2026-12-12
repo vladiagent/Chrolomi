@@ -1,0 +1,23 @@
+{
+  "name": "Chrolomi Fern",
+  "background": "#141815",
+  "foreground": "#EAF0E8",
+  "selectionBackground": "#3D5545",
+  "cursorColor": "#BED7B5",
+  "black": "#262D29",
+  "red": "#E89996",
+  "green": "#9FC59B",
+  "yellow": "#E1C88D",
+  "blue": "#98B8DB",
+  "purple": "#BBA9D9",
+  "cyan": "#8EC9C2",
+  "white": "#D4DCD1",
+  "brightBlack": "#94A298",
+  "brightRed": "#F5AFAC",
+  "brightGreen": "#B9DCAC",
+  "brightYellow": "#F0D99F",
+  "brightBlue": "#B1CEEE",
+  "brightPurple": "#D3BDED",
+  "brightCyan": "#A5DFD5",
+  "brightWhite": "#F5F8F3"
+}

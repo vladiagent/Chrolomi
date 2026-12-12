@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Chrolomi palette",
+  "$defs": {
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9A-F]{6}$",
+      "maxLength": 7
+    }
+  },
+  "type": "object",
+  "required": [
+    "name",
+    "mode",
+    "colors",
+    "ansi"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "enum": [
+        "Dew",
+        "Fern",
+        "Canopy",
+        "Midnight"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "light",
+        "dark"
+      ]
+    },
+    "colors": {
+      "type": "object",
+      "required": [
+        "background",
+        "surface",
+        "elevated",
+        "overlay",
+        "border",
+        "text",
+        "secondary",
+        "muted",
+        "accent",
+        "accentHover",
+        "onAccent",
+        "selection",
+        "cursor",
+        "red",
+        "orange",
+        "yellow",
+        "green",
+        "cyan",
+        "blue",
+        "purple",
+        "pink"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "background": {
+          "$ref": "#/$defs/color"
+        },
+        "surface": {
+          "$ref": "#/$defs/color"
+        },
+        "elevated": {
+          "$ref": "#/$defs/color"
+        },
+        "overlay": {
+          "$ref": "#/$defs/color"
+        },
+        "border": {
+          "$ref": "#/$defs/color"
+        },
+        "text": {
+          "$ref": "#/$defs/color"
+        },
+        "secondary": {
+          "$ref": "#/$defs/color"
+        },
+        "muted": {
+          "$ref": "#/$defs/color"
+        },
+        "accent": {
+          "$ref": "#/$defs/color"
+        },
+        "accentHover": {
+          "$ref": "#/$defs/color"
+        },
+        "onAccent": {
+          "$ref": "#/$defs/color"
+        },
+        "selection": {
+          "$ref": "#/$defs/color"
+        },
+        "cursor": {
+          "$ref": "#/$defs/color"
+        },
+        "red": {
+          "$ref": "#/$defs/color"
+        },
+        "orange": {
+          "$ref": "#/$defs/color"
+        },
+        "yellow": {
+          "$ref": "#/$defs/color"
+        },
+        "green": {
+          "$ref": "#/$defs/color"
+        },
+        "cyan": {
+          "$ref": "#/$defs/color"
+        },
+        "blue": {
+          "$ref": "#/$defs/color"
+        },
+        "purple": {
+          "$ref": "#/$defs/color"
+        },
+        "pink": {
+          "$ref": "#/$defs/color"
+        }
+      }
+    },
+    "ansi": {
+      "type": "object",
+      "required": [
+        "black",
+        "red",
+        "green",
+        "yellow",
+        "blue",
+        "purple",
+        "cyan",
+        "white",
+        "brightBlack",
+        "brightRed",
+        "brightGreen",
+        "brightYellow",
+        "brightBlue",
+        "brightPurple",
+        "brightCyan",
+        "brightWhite"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "black": {
+          "$ref": "#/$defs/color"
+        },
+        "red": {
+          "$ref": "#/$defs/color"
+        },
+        "green": {
+          "$ref": "#/$defs/color"
+        },
+        "yellow": {
+          "$ref": "#/$defs/color"
+        },
+        "blue": {
+          "$ref": "#/$defs/color"
+        },
+        "purple": {
+          "$ref": "#/$defs/color"
+        },
+        "cyan": {
+          "$ref": "#/$defs/color"
+        },
+        "white": {
+          "$ref": "#/$defs/color"
+        },
+        "brightBlack": {
+          "$ref": "#/$defs/color"
+        },
+        "brightRed": {
+          "$ref": "#/$defs/color"
+        },
+        "brightGreen": {
+          "$ref": "#/$defs/color"
+        },
+        "brightYellow": {
+          "$ref": "#/$defs/color"
+        },
+        "brightBlue": {
+          "$ref": "#/$defs/color"
+        },
+        "brightPurple": {
+          "$ref": "#/$defs/color"
+        },
+        "brightCyan": {
+          "$ref": "#/$defs/color"
+        },
+        "brightWhite": {
+          "$ref": "#/$defs/color"
+        }
+      }
+    }
+  },
+  "if": {
+    "properties": {
+      "name": {
+        "const": "Dew"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "mode": {
+        "const": "light"
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "mode": {
+        "const": "dark"
+      }
+    }
+  }
+}

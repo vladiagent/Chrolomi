@@ -1,0 +1,23 @@
+{
+  "name": "Chrolomi Canopy",
+  "background": "#0D1716",
+  "foreground": "#E1F0E9",
+  "selectionBackground": "#2A5148",
+  "cursorColor": "#9DDEC1",
+  "black": "#1A2E29",
+  "red": "#E79389",
+  "green": "#8FC595",
+  "yellow": "#E1C782",
+  "blue": "#8FB6D8",
+  "purple": "#B4A6D7",
+  "cyan": "#7AC7C7",
+  "white": "#C4DAD1",
+  "brightBlack": "#89A89F",
+  "brightRed": "#F4A69E",
+  "brightGreen": "#A7DEAE",
+  "brightYellow": "#F1D794",
+  "brightBlue": "#A6CEF2",
+  "brightPurple": "#CBBCEB",
+  "brightCyan": "#94E0DE",
+  "brightWhite": "#ECADC4"
+}

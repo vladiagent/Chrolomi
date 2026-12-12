@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 514 560" width="514" height="560" font-family="Google Sans, DejaVu Sans, sans-serif">
+<title>Chrolomi Fern · Bash and ANSI colors</title>
+<clipPath id="terminal"><rect width="514" height="560" rx="24"/></clipPath>
+<g clip-path="url(#terminal)">
+<rect x="0" y="0" width="514" height="560" rx="0" fill="#141815"/>
+<rect x="0" y="0" width="514" height="52" rx="0" fill="#1F2521"/>
+<rect x="0" y="518" width="514" height="42" rx="0" fill="#1F2521"/>
+<path d="M25 19l8 7-8 7m10 0h9" fill="none" stroke="#91A88E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="32" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#EAF0E8" font-weight="normal" text-anchor="start">bash</text>
+<text x="490" y="32" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#C2CCC2" font-weight="normal" text-anchor="end">~/chrolomi</text>
+<text x="26" y="86" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#91A88E">io@pc</tspan><tspan fill="#98B8DB"> ~/chrolomi </tspan><tspan fill="#9FC59B">$ </tspan><tspan fill="#EAF0E8">head palettes/fern.json</tspan></text>
+<text x="26" y="110" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">{</tspan></text>
+<text x="26" y="134" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">  &quot;name&quot;: &quot;Fern&quot;,</tspan></text>
+<text x="26" y="158" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">  &quot;mode&quot;: &quot;dark&quot;,</tspan></text>
+<text x="26" y="182" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">  &quot;colors&quot;: {</tspan></text>
+<text x="26" y="206" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">    &quot;background&quot;: &quot;#141815&quot;,</tspan></text>
+<text x="26" y="230" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">    &quot;surface&quot;: &quot;#1F2521&quot;,</tspan></text>
+<text x="26" y="254" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">    &quot;elevated&quot;: &quot;#282F2A&quot;,</tspan></text>
+<text x="26" y="278" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">    &quot;overlay&quot;: &quot;#343D36&quot;,</tspan></text>
+<text x="26" y="302" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">    &quot;border&quot;: &quot;#424D44&quot;,</tspan></text>
+<text x="26" y="326" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#EAF0E8">    &quot;text&quot;: &quot;#EAF0E8&quot;,</tspan></text>
+<text x="26" y="374" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#91A88E">io@pc</tspan><tspan fill="#98B8DB"> ~/chrolomi </tspan><tspan fill="#9FC59B">$ </tspan><tspan fill="#EAF0E8">bash scripts/ansi.sh</tspan></text>
+<rect x="26" y="382" width="41" height="24" rx="0" fill="#262D29"/>
+<rect x="77" y="382" width="41" height="24" rx="0" fill="#E89996"/>
+<rect x="128" y="382" width="41" height="24" rx="0" fill="#9FC59B"/>
+<rect x="179" y="382" width="41" height="24" rx="0" fill="#E1C88D"/>
+<rect x="230" y="382" width="41" height="24" rx="0" fill="#98B8DB"/>
+<rect x="281" y="382" width="41" height="24" rx="0" fill="#BBA9D9"/>
+<rect x="332" y="382" width="41" height="24" rx="0" fill="#8EC9C2"/>
+<rect x="383" y="382" width="41" height="24" rx="0" fill="#D4DCD1"/>
+<rect x="26" y="406" width="41" height="24" rx="0" fill="#94A298"/>
+<rect x="77" y="406" width="41" height="24" rx="0" fill="#F5AFAC"/>
+<rect x="128" y="406" width="41" height="24" rx="0" fill="#B9DCAC"/>
+<rect x="179" y="406" width="41" height="24" rx="0" fill="#F0D99F"/>
+<rect x="230" y="406" width="41" height="24" rx="0" fill="#B1CEEE"/>
+<rect x="281" y="406" width="41" height="24" rx="0" fill="#D3BDED"/>
+<rect x="332" y="406" width="41" height="24" rx="0" fill="#A5DFD5"/>
+<rect x="383" y="406" width="41" height="24" rx="0" fill="#F5F8F3"/>
+<text x="26" y="470" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#91A88E">io@pc</tspan><tspan fill="#98B8DB"> ~/chrolomi </tspan><tspan fill="#9FC59B">$ </tspan><tspan fill="#EAF0E8"></tspan></text>
+<rect x="210" y="454" width="10" height="21" rx="0" fill="#BED7B5"/>
+<text x="25" y="545" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#91A88E" font-weight="normal" text-anchor="start">1  bash</text>
+<text x="490" y="545" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#A0ADA2" font-weight="normal" text-anchor="end">2  nvim</text>
+</g>
+</svg>

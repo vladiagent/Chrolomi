@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 560" width="1280" height="560" font-family="Google Sans, DejaVu Sans, sans-serif">
+<title>Chrolomi Canopy · terminal and editor</title>
+<clipPath id="terminal"><rect width="514" height="560" rx="24"/></clipPath>
+<g clip-path="url(#terminal)">
+<rect x="0" y="0" width="514" height="560" rx="0" fill="#0D1716"/>
+<rect x="0" y="0" width="514" height="52" rx="0" fill="#142421"/>
+<rect x="0" y="518" width="514" height="42" rx="0" fill="#142421"/>
+<path d="M25 19l8 7-8 7m10 0h9" fill="none" stroke="#82B59E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="32" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#E1F0E9" font-weight="normal" text-anchor="start">bash</text>
+<text x="490" y="32" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#B1CAC1" font-weight="normal" text-anchor="end">~/chrolomi</text>
+<text x="26" y="86" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#82B59E">io@pc</tspan><tspan fill="#8FB6D8"> ~/chrolomi </tspan><tspan fill="#8FC595">$ </tspan><tspan fill="#E1F0E9">head palettes/canopy.json</tspan></text>
+<text x="26" y="110" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">{</tspan></text>
+<text x="26" y="134" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">  &quot;name&quot;: &quot;Canopy&quot;,</tspan></text>
+<text x="26" y="158" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">  &quot;mode&quot;: &quot;dark&quot;,</tspan></text>
+<text x="26" y="182" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">  &quot;colors&quot;: {</tspan></text>
+<text x="26" y="206" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    &quot;background&quot;: &quot;#0D1716&quot;,</tspan></text>
+<text x="26" y="230" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    &quot;surface&quot;: &quot;#142421&quot;,</tspan></text>
+<text x="26" y="254" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    &quot;elevated&quot;: &quot;#1C302B&quot;,</tspan></text>
+<text x="26" y="278" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    &quot;overlay&quot;: &quot;#283F38&quot;,</tspan></text>
+<text x="26" y="302" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    &quot;border&quot;: &quot;#39544A&quot;,</tspan></text>
+<text x="26" y="326" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    &quot;text&quot;: &quot;#E1F0E9&quot;,</tspan></text>
+<text x="26" y="374" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#82B59E">io@pc</tspan><tspan fill="#8FB6D8"> ~/chrolomi </tspan><tspan fill="#8FC595">$ </tspan><tspan fill="#E1F0E9">bash scripts/ansi.sh</tspan></text>
+<rect x="26" y="382" width="41" height="24" rx="0" fill="#1A2E29"/>
+<rect x="77" y="382" width="41" height="24" rx="0" fill="#E79389"/>
+<rect x="128" y="382" width="41" height="24" rx="0" fill="#8FC595"/>
+<rect x="179" y="382" width="41" height="24" rx="0" fill="#E1C782"/>
+<rect x="230" y="382" width="41" height="24" rx="0" fill="#8FB6D8"/>
+<rect x="281" y="382" width="41" height="24" rx="0" fill="#B4A6D7"/>
+<rect x="332" y="382" width="41" height="24" rx="0" fill="#7AC7C7"/>
+<rect x="383" y="382" width="41" height="24" rx="0" fill="#C4DAD1"/>
+<rect x="26" y="406" width="41" height="24" rx="0" fill="#89A89F"/>
+<rect x="77" y="406" width="41" height="24" rx="0" fill="#F4A69E"/>
+<rect x="128" y="406" width="41" height="24" rx="0" fill="#A7DEAE"/>
+<rect x="179" y="406" width="41" height="24" rx="0" fill="#F1D794"/>
+<rect x="230" y="406" width="41" height="24" rx="0" fill="#A6CEF2"/>
+<rect x="281" y="406" width="41" height="24" rx="0" fill="#CBBCEB"/>
+<rect x="332" y="406" width="41" height="24" rx="0" fill="#94E0DE"/>
+<rect x="383" y="406" width="41" height="24" rx="0" fill="#ECADC4"/>
+<text x="26" y="470" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#82B59E">io@pc</tspan><tspan fill="#8FB6D8"> ~/chrolomi </tspan><tspan fill="#8FC595">$ </tspan><tspan fill="#E1F0E9"></tspan></text>
+<rect x="210" y="454" width="10" height="21" rx="0" fill="#9DDEC1"/>
+<text x="25" y="545" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#82B59E" font-weight="normal" text-anchor="start">1  bash</text>
+<text x="490" y="545" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">2  nvim</text>
+</g>
+<g transform="translate(530 0)">
+<clipPath id="editor"><rect width="750" height="560" rx="24"/></clipPath>
+<g clip-path="url(#editor)">
+<rect x="0" y="0" width="750" height="560" rx="0" fill="#0D1716"/>
+<rect x="0" y="0" width="750" height="52" rx="0" fill="#142421"/>
+<rect x="0" y="518" width="750" height="42" rx="0" fill="#142421"/>
+<rect x="0" y="0" width="193" height="52" rx="0" fill="#0D1716"/>
+<rect x="0" y="0" width="193" height="3" rx="0" fill="#82B59E"/>
+<text x="24" y="33" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#E1F0E9" font-weight="normal" text-anchor="start">palette.py</text>
+<text x="160" y="33" font-family="Google Sans, DejaVu Sans, sans-serif" font-size="20" fill="#92B0A4" font-weight="normal" text-anchor="start">×</text>
+<text x="218" y="33" font-family="DejaVu Sans Mono, monospace" font-size="17" fill="#B1CAC1" font-weight="normal" text-anchor="start">canopy.json</text>
+<text x="726" y="30" font-family="Google Sans, DejaVu Sans, sans-serif" font-size="20" fill="#92B0A4" font-weight="normal" text-anchor="end">···</text>
+<text x="48" y="86" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">15</text>
+<text x="75" y="86" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">def</tspan><tspan fill="#8FB6D8"> rgb</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">value</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">:</tspan></text>
+<text x="48" y="110" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">16</text>
+<text x="75" y="110" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">    return</tspan><tspan fill="#E1C782"> tuple</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1C782">bytes</tspan><tspan fill="#B1CAC1">.</tspan><tspan fill="#8FB6D8">fromhex</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">value</tspan><tspan fill="#B1CAC1">[</tspan><tspan fill="#DDA379">1</tspan><tspan fill="#B1CAC1">:</tspan><tspan fill="#B1CAC1">]</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">)</tspan></text>
+<text x="48" y="134" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">17</text>
+<text x="48" y="158" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">18</text>
+<text x="48" y="182" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">19</text>
+<text x="75" y="182" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">def</tspan><tspan fill="#8FB6D8"> luminance</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">value</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">:</tspan></text>
+<text x="48" y="206" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">20</text>
+<text x="75" y="206" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#8FC595">    &quot;&quot;&quot;Linearize sRGB channels before weighting them.&quot;&quot;&quot;</tspan></text>
+<text x="48" y="230" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">21</text>
+<text x="75" y="230" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">    def</tspan><tspan fill="#8FB6D8"> linear</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">channel</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">:</tspan></text>
+<text x="48" y="254" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">22</text>
+<text x="75" y="254" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">        c</tspan><tspan fill="#7AC7C7"> =</tspan><tspan fill="#E1F0E9"> channel</tspan><tspan fill="#7AC7C7"> /</tspan><tspan fill="#DDA379"> 255</tspan></text>
+<text x="48" y="278" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">23</text>
+<text x="75" y="278" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">        if</tspan><tspan fill="#E1F0E9"> c</tspan><tspan fill="#7AC7C7"> &lt;=</tspan><tspan fill="#DDA379"> .04045</tspan><tspan fill="#B1CAC1">:</tspan></text>
+<text x="48" y="302" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">24</text>
+<text x="75" y="302" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">            return</tspan><tspan fill="#E1F0E9"> c</tspan><tspan fill="#7AC7C7"> /</tspan><tspan fill="#DDA379"> 12.92</tspan></text>
+<text x="48" y="326" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">25</text>
+<text x="75" y="326" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">        return</tspan><tspan fill="#B1CAC1"> (</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">c</tspan><tspan fill="#7AC7C7"> +</tspan><tspan fill="#DDA379"> .055</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#7AC7C7"> /</tspan><tspan fill="#DDA379"> 1.055</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#7AC7C7"> **</tspan><tspan fill="#DDA379"> 2.4</tspan></text>
+<text x="48" y="350" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">26</text>
+<text x="75" y="350" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    r</tspan><tspan fill="#B1CAC1">,</tspan><tspan fill="#E1F0E9"> g</tspan><tspan fill="#B1CAC1">,</tspan><tspan fill="#E1F0E9"> b</tspan><tspan fill="#7AC7C7"> =</tspan><tspan fill="#8FB6D8"> map</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#8FB6D8">linear</tspan><tspan fill="#B1CAC1">,</tspan><tspan fill="#8FB6D8"> rgb</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">value</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">)</tspan></text>
+<text x="48" y="374" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">27</text>
+<text x="75" y="374" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">    return</tspan><tspan fill="#DDA379"> .2126</tspan><tspan fill="#7AC7C7"> *</tspan><tspan fill="#E1F0E9"> r</tspan><tspan fill="#7AC7C7"> +</tspan><tspan fill="#DDA379"> .7152</tspan><tspan fill="#7AC7C7"> *</tspan><tspan fill="#E1F0E9"> g</tspan><tspan fill="#7AC7C7"> +</tspan><tspan fill="#DDA379"> .0722</tspan><tspan fill="#7AC7C7"> *</tspan><tspan fill="#E1F0E9"> b</tspan></text>
+<text x="48" y="398" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">28</text>
+<text x="48" y="422" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">29</text>
+<text x="48" y="446" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">30</text>
+<text x="75" y="446" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">def</tspan><tspan fill="#8FB6D8"> contrast</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">a</tspan><tspan fill="#B1CAC1">,</tspan><tspan fill="#E1F0E9"> b</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">:</tspan></text>
+<text x="48" y="470" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#92B0A4" font-weight="normal" text-anchor="end">31</text>
+<text x="75" y="470" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#E1F0E9">    low</tspan><tspan fill="#B1CAC1">,</tspan><tspan fill="#E1F0E9"> high</tspan><tspan fill="#7AC7C7"> =</tspan><tspan fill="#8FB6D8"> sorted</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#B1CAC1">[</tspan><tspan fill="#8FB6D8">luminance</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">a</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">,</tspan><tspan fill="#8FB6D8"> luminance</tspan><tspan fill="#B1CAC1">(</tspan><tspan fill="#E1F0E9">b</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#B1CAC1">]</tspan><tspan fill="#B1CAC1">)</tspan></text>
+<rect x="0" y="476" width="750" height="24" rx="0" fill="#142421"/>
+<text x="48" y="494" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#82B59E" font-weight="normal" text-anchor="end">32</text>
+<text x="75" y="494" xml:space="preserve" font-size="17" font-family="DejaVu Sans Mono, monospace"><tspan fill="#B4A6D7">    return</tspan><tspan fill="#B1CAC1"> (</tspan><tspan fill="#E1F0E9">high</tspan><tspan fill="#7AC7C7"> +</tspan><tspan fill="#DDA379"> .05</tspan><tspan fill="#B1CAC1">)</tspan><tspan fill="#7AC7C7"> /</tspan><tspan fill="#B1CAC1"> (</tspan><tspan fill="#E1F0E9">low</tspan><tspan fill="#7AC7C7"> +</tspan><tspan fill="#DDA379"> .05</tspan><tspan fill="#B1CAC1">)</tspan></text>
+<rect x="454" y="478" width="2" height="20" rx="0" fill="#9DDEC1"/>
+<path d="M29 528v14m0-4q12 0 12-9" fill="none" stroke="#82B59E" stroke-width="2"/>
+<circle cx="29" cy="528" r="3" fill="#82B59E"/>
+<circle cx="29" cy="544" r="3" fill="#82B59E"/>
+<circle cx="41" cy="529" r="3" fill="#82B59E"/>
+<text x="55" y="545" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#E1F0E9" font-weight="normal" text-anchor="start">main</text>
+<text x="726" y="545" font-family="DejaVu Sans Mono, monospace" font-size="16" fill="#B1CAC1" font-weight="normal" text-anchor="end">Ln 32, Col 38    UTF-8    Python</text>
+</g>
+</g>
+</svg>

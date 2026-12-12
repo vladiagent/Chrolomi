@@ -1,0 +1,37 @@
+{
+  "name": "chrolomi",
+  "displayName": "Chrolomi",
+  "version": "0.1.0",
+  "publisher": "vladiagent",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Chrolomi Dew",
+        "uiTheme": "vs",
+        "path": "./themes/dew.json"
+      },
+      {
+        "label": "Chrolomi Fern",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fern.json"
+      },
+      {
+        "label": "Chrolomi Canopy",
+        "uiTheme": "vs-dark",
+        "path": "./themes/canopy.json"
+      },
+      {
+        "label": "Chrolomi Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight.json"
+      }
+    ]
+  }
+}

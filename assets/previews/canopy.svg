@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 342" width="640" height="342" font-family="Google Sans, DejaVu Sans, sans-serif">
+<title>Chrolomi Canopy · syntax and ANSI colors</title>
+<rect x="0" y="0" width="640" height="342" rx="26" fill="#0D1716"/>
+<text x="30" y="55" font-family="Google Sans, DejaVu Sans, sans-serif" font-size="35" fill="#E1F0E9" font-weight="bold" text-anchor="start">Canopy</text>
+<text x="606" y="51" font-family="DejaVu Sans Mono, monospace" font-size="21" fill="#82B59E" font-weight="normal" text-anchor="end">accent  #82B59E</text>
+<rect x="30" y="85" width="136" height="36" rx="9" fill="#E79389"/>
+<text x="30" y="144" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#E79389</text>
+<rect x="178" y="85" width="136" height="36" rx="9" fill="#DDA379"/>
+<text x="178" y="144" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#DDA379</text>
+<rect x="326" y="85" width="136" height="36" rx="9" fill="#E1C782"/>
+<text x="326" y="144" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#E1C782</text>
+<rect x="474" y="85" width="136" height="36" rx="9" fill="#8FC595"/>
+<text x="474" y="144" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#8FC595</text>
+<rect x="30" y="162" width="136" height="36" rx="9" fill="#7AC7C7"/>
+<text x="30" y="221" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#7AC7C7</text>
+<rect x="178" y="162" width="136" height="36" rx="9" fill="#8FB6D8"/>
+<text x="178" y="221" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#8FB6D8</text>
+<rect x="326" y="162" width="136" height="36" rx="9" fill="#B4A6D7"/>
+<text x="326" y="221" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#B4A6D7</text>
+<rect x="474" y="162" width="136" height="36" rx="9" fill="#D698B3"/>
+<text x="474" y="221" font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#B1CAC1" font-weight="normal" text-anchor="start">#D698B3</text>
+<text x="30" y="261" font-family="Google Sans, DejaVu Sans, sans-serif" font-size="17" fill="#92B0A4" font-weight="bold" text-anchor="start">ANSI</text>
+<rect x="30" y="275" width="69" height="19" rx="4" fill="#1A2E29"/>
+<rect x="103" y="275" width="69" height="19" rx="4" fill="#E79389"/>
+<rect x="176" y="275" width="69" height="19" rx="4" fill="#8FC595"/>
+<rect x="249" y="275" width="69" height="19" rx="4" fill="#E1C782"/>
+<rect x="322" y="275" width="69" height="19" rx="4" fill="#8FB6D8"/>
+<rect x="395" y="275" width="69" height="19" rx="4" fill="#B4A6D7"/>
+<rect x="468" y="275" width="69" height="19" rx="4" fill="#7AC7C7"/>
+<rect x="541" y="275" width="69" height="19" rx="4" fill="#C4DAD1"/>
+<rect x="30" y="298" width="69" height="19" rx="4" fill="#89A89F"/>
+<rect x="103" y="298" width="69" height="19" rx="4" fill="#F4A69E"/>
+<rect x="176" y="298" width="69" height="19" rx="4" fill="#A7DEAE"/>
+<rect x="249" y="298" width="69" height="19" rx="4" fill="#F1D794"/>
+<rect x="322" y="298" width="69" height="19" rx="4" fill="#A6CEF2"/>
+<rect x="395" y="298" width="69" height="19" rx="4" fill="#CBBCEB"/>
+<rect x="468" y="298" width="69" height="19" rx="4" fill="#94E0DE"/>
+<rect x="541" y="298" width="69" height="19" rx="4" fill="#ECADC4"/>
+</svg>

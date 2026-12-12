@@ -1,0 +1,61 @@
+@define-color chrolomi_background #0D1716;
+@define-color chrolomi_surface #142421;
+@define-color chrolomi_elevated #1C302B;
+@define-color chrolomi_overlay #283F38;
+@define-color chrolomi_border #39544A;
+@define-color chrolomi_text #E1F0E9;
+@define-color chrolomi_secondary #B1CAC1;
+@define-color chrolomi_muted #92B0A4;
+@define-color chrolomi_accent #82B59E;
+@define-color chrolomi_accentHover #9DCCB7;
+@define-color chrolomi_onAccent #081A14;
+@define-color chrolomi_selection #2A5148;
+@define-color chrolomi_cursor #9DDEC1;
+@define-color chrolomi_red #E79389;
+@define-color chrolomi_orange #DDA379;
+@define-color chrolomi_yellow #E1C782;
+@define-color chrolomi_green #8FC595;
+@define-color chrolomi_cyan #7AC7C7;
+@define-color chrolomi_blue #8FB6D8;
+@define-color chrolomi_purple #B4A6D7;
+@define-color chrolomi_pink #D698B3;
+
+@define-color theme_bg_color @chrolomi_surface;
+@define-color theme_fg_color @chrolomi_text;
+@define-color theme_base_color @chrolomi_background;
+@define-color theme_text_color @chrolomi_text;
+@define-color theme_selected_bg_color @chrolomi_selection;
+@define-color theme_selected_fg_color @chrolomi_text;
+@define-color borders @chrolomi_border;
+
+window, .background, popover, menu, menubar, toolbar, notebook > header {
+  background-color: @chrolomi_surface;
+  color: @chrolomi_text;
+}
+headerbar, button {
+  background: @chrolomi_elevated;
+  color: @chrolomi_text;
+  border-color: @chrolomi_border;
+  text-shadow: none;
+  box-shadow: none;
+}
+button:hover, menuitem:hover, row:hover { background: @chrolomi_overlay; color: @chrolomi_text; }
+entry, textview, textview text, treeview, list, .view {
+  background-color: @chrolomi_background;
+  color: @chrolomi_text;
+  border-color: @chrolomi_border;
+  caret-color: @chrolomi_cursor;
+}
+entry:focus, button:focus { border-color: @chrolomi_accent; }
+selection, row:selected, treeview:selected, .view:selected {
+  background-color: @chrolomi_selection;
+  color: @chrolomi_text;
+}
+button:checked, button.suggested-action, switch:checked, progressbar progress {
+  background: @chrolomi_accent;
+  color: @chrolomi_onAccent;
+}
+button.suggested-action:hover { background: @chrolomi_accentHover; }
+button.destructive-action { background: @chrolomi_red; color: @chrolomi_background; }
+tooltip, tooltip label { background-color: @chrolomi_elevated; color: @chrolomi_text; }
+*:disabled { color: @chrolomi_muted; }
