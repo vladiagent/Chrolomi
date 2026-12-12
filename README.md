@@ -1,3 +1,6 @@
+*WARNING - CHROLOMI IS STILL IN PUBLIC BETA!*
+
+
 <p align="center">
   <img src="assets/banner.svg" width="100%" alt="chrolomi — Naturally digital.">
 </p>
